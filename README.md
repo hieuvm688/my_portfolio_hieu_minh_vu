@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  🌐 <strong>Live Demo:</strong> <a href="https://hieuvm688.github.io/Myportfolio_HieuMinhVu/">https://hieuvm688.github.io/Myportfolio_HieuMinhVu/</a><br>
+  🌐 <strong>Live Demo:</strong> <a href="https://hieuvm688.github.io/my_portfolio_hieu_minh_vu/">https://hieuvm688.github.io/my_portfolio_hieu_minh_vu/</a><br>
   📱 <strong>Bilingual Portfolio:</strong> Seamless instant switching between <strong>Tiếng Việt (VI)</strong> and <strong>English (EN)</strong> with zero page reload.
 </p>
 
@@ -128,7 +128,7 @@
 
 - 💼 **LinkedIn:** [https://www.linkedin.com/in/hieuvm688/](https://www.linkedin.com/in/hieuvm688/)
 - 💻 **GitHub:** [https://github.com/hieuvm688](https://github.com/hieuvm688)
-- 🌐 **Live Portfolio:** [https://hieuvm688.github.io/Myportfolio_HieuMinhVu/](https://hieuvm688.github.io/Myportfolio_HieuMinhVu/)
+- 🌐 **Live Portfolio:** [https://hieuvm688.github.io/my_portfolio_hieu_minh_vu/](https://hieuvm688.github.io/my_portfolio_hieu_minh_vu/)
 - 📧 **Email:** [hieuvm.bo.01@gmail.com](mailto:hieuvm.bo.01@gmail.com)
 - 📞 **Phone / Zalo:** `0356.239.688`
 - 📍 **Location:** Cau Giay / Nam Tu Liem, Hanoi, Vietnam
