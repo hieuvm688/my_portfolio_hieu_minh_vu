@@ -3,35 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hieu Minh Vu - Fullstack Software Engineer (.NET 8, Flutter, React MFE, AWS IoT Core & Tuya Smart Home). Enterprise Developer Portfolio.">
+    <meta name="description" content="Vu Minh Hieu - Enterprise Fullstack Software Engineer (.NET 8, Flutter, React MFE, AWS IoT Core & Tuya Smart Home).">
     <meta name="author" content="Vu Minh Hieu">
-    
+
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Hieu Minh Vu | Fullstack Software Engineer (.NET & Flutter)">
-    <meta property="og:description" content="3+ years building Enterprise Backend (.NET 8, Microservices, BFF), Cross-platform (Flutter), and Dual Smart Home IoT Ecosystems (AWS & Tuya).">
+    <meta property="og:title" content="Vu Minh Hieu | Fullstack Software Engineer (.NET 8 & Flutter)">
+    <meta property="og:description" content="3+ years architecting Enterprise Backend (.NET 8, Microservices, BFF), Cross-platform (Flutter), and Dual Smart Home IoT Ecosystems (AWS & Tuya).">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="assets/img/perfil.png">
+    <meta property="og:image" content="assets/img/hero-profile.jpg">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <!-- CSS (?v= để phá cache trình duyệt/CDN khi đổi CSS) -->
-    <link rel="stylesheet" href="assets/css/styles.css?v=4">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css?v=5">
 
     <!-- Boxicons -->
     <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 
-    <title>Hieu Minh Vu | Fullstack Software Engineer (.NET & Flutter)</title>
+    <title>Vũ Minh Hiếu | Kỹ Sư Phần Mềm Fullstack (.NET 8 &amp; Flutter)</title>
 </head>
 <body>
+    <a href="#main-content" class="skip-link" data-i18n="skip_to_content">Chuyển đến nội dung chính</a>
+
     <!--===== HEADER =====-->
     <header class="header" id="header">
-        <nav class="navbar container">
+        <nav class="navbar container" aria-label="Primary Navigation">
             <a href="#home" class="nav-brand">
+                <span class="nav-brand-monogram" aria-hidden="true">VMH</span>
                 <span>Hieu Minh Vu</span>
-                <span class="nav-brand-badge">Fullstack .NET / Flutter</span>
+                <span class="nav-brand-badge">.NET 8 / Flutter / IoT</span>
             </a>
 
             <div class="nav-actions">
@@ -39,35 +42,35 @@
                     <ul class="nav-list">
                         <li class="nav-item"><a href="#home" class="nav-link active-link" data-i18n="nav_home">Trang chủ</a></li>
                         <li class="nav-item"><a href="#about" class="nav-link" data-i18n="nav_about">Giới thiệu</a></li>
+                        <li class="nav-item"><a href="#architecture" class="nav-link" data-i18n="nav_arch">Kiến trúc</a></li>
                         <li class="nav-item"><a href="#skills" class="nav-link" data-i18n="nav_skills">Kỹ năng</a></li>
                         <li class="nav-item"><a href="#experience" class="nav-link" data-i18n="nav_experience">Kinh nghiệm</a></li>
                         <li class="nav-item"><a href="#projects" class="nav-link" data-i18n="nav_projects">Dự án</a></li>
-                        <li class="nav-item"><a href="#certifications" class="nav-link" data-i18n="nav_certifications">Chứng chỉ</a></li>
                         <li class="nav-item"><a href="#contact" class="nav-link" data-i18n="nav_contact">Liên hệ</a></li>
                     </ul>
                 </div>
 
                 <!-- Language Switcher -->
-                <div class="lang-switcher" id="lang-switcher">
-                    <button class="lang-btn active" data-lang="vi" id="btn-lang-vi">VI</button>
-                    <button class="lang-btn" data-lang="en" id="btn-lang-en">EN</button>
+                <div class="lang-switcher" id="lang-switcher" role="group" aria-label="Language Switcher">
+                    <button type="button" class="lang-btn active" data-lang="vi" id="btn-lang-vi" aria-pressed="true">VI</button>
+                    <button type="button" class="lang-btn" data-lang="en" id="btn-lang-en" aria-pressed="false">EN</button>
                 </div>
 
-                <div class="nav-toggle" id="nav-toggle">
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
                     <i class='bx bx-menu'></i>
-                </div>
+                </button>
             </div>
         </nav>
     </header>
 
-    <main class="main">
+    <main class="main" id="main-content">
         <!--===== HERO SECTION =====-->
         <section class="hero" id="home">
             <div class="container hero-grid">
                 <div class="hero-content">
                     <div class="hero-badge">
-                        <span class="status-dot"></span>
-                        <span data-i18n="hero_badge">Sẵn sàng cho cơ hội Fullstack / .NET / Flutter / IoT</span>
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span data-i18n="hero_badge">Sẵn sàng cho vai trò Senior Fullstack / Mobile &amp; IoT Architect</span>
                     </div>
 
                     <h1 class="hero-title">
@@ -76,45 +79,61 @@
                     </h1>
 
                     <p class="hero-subtitle" data-i18n="hero_subtitle">
-                        Kỹ sư Phần mềm Fullstack với hơn 3 năm kinh nghiệm phát triển hệ thống Backend hiệu năng cao (.NET 8, Microservices, BFF Gateway), Ứng dụng Đa nền tảng (Flutter, React MFE, WPF) và Vận hành Hệ sinh thái IoT Smart Home 2 nền tảng song song (AWS IoT Core & Tuya SDK) tại Sunhouse Group và Brother Vietnam.
+                        Kỹ sư Phần mềm Fullstack với 3+ năm thực chiến thiết kế Backend hiệu năng cao (.NET 8, Microservices, BFF Gateway), Super App đa nền tảng (Flutter, React MFE) và vận hành song song 2 hệ sinh thái IoT Smart Home (AWS IoT Core &amp; Tuya SDK) tại Sunhouse Group &amp; Brother Vietnam.
                     </p>
+
+                    <div class="hero-stack-strip" aria-label="Core Technology Stack">
+                        <span class="stack-pill"><i class='bx bx-check-circle'></i> .NET 8 / YARP BFF</span>
+                        <span class="stack-pill"><i class='bx bx-check-circle'></i> Flutter / Riverpod 2.x</span>
+                        <span class="stack-pill"><i class='bx bx-check-circle'></i> AWS IoT &amp; Tuya SDK</span>
+                        <span class="stack-pill"><i class='bx bx-check-circle'></i> SQL Tuning</span>
+                    </div>
 
                     <div class="hero-actions">
                         <a href="#projects" class="btn btn-primary">
-                            <i class='bx bx-briefcase-alt-2'></i>
-                            <span data-i18n="btn_explore_projects">Khám phá Dự án</span>
+                            <i class='bx bx-layer'></i>
+                            <span data-i18n="btn_explore_projects">Xem Case Studies</span>
                         </a>
-                        <a href="#contact" class="btn btn-outline">
+                        <a href="#architecture" class="btn btn-outline">
+                            <i class='bx bx-sitemap'></i>
+                            <span data-i18n="btn_view_arch">Kiến trúc hệ thống</span>
+                        </a>
+                        <a href="#contact" class="btn btn-ghost">
                             <i class='bx bx-envelope'></i>
-                            <span data-i18n="btn_contact_me">Liên hệ ngay</span>
+                            <span data-i18n="btn_contact_me">Liên hệ</span>
                         </a>
                     </div>
 
                     <div class="hero-social">
-                        <a href="https://www.linkedin.com/in/hieuvm688/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn Profile">
+                        <a href="https://www.linkedin.com/in/hieuvm688/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn Profile" aria-label="LinkedIn Profile">
                             <i class='bx bxl-linkedin'></i>
                         </a>
-                        <a href="https://github.com/hieuvm688" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub Profile">
+                        <a href="https://github.com/hieuvm688" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub Profile" aria-label="GitHub Profile">
                             <i class='bx bxl-github'></i>
                         </a>
-                        <a href="mailto:hieuvm.bo.01@gmail.com" class="social-link" title="Send Email">
+                        <a href="mailto:hieuvm.bo.01@gmail.com" class="social-link" title="Send Email" aria-label="Send Email">
                             <i class='bx bx-envelope'></i>
                         </a>
-                        <a href="tel:0356239688" class="social-link" title="Call Me">
+                        <a href="tel:0356239688" class="social-link" title="Call Me" aria-label="Call Phone">
                             <i class='bx bx-phone'></i>
                         </a>
+                        <button type="button" class="copy-email-pill" id="btn-copy-email-hero" title="Copy Email">
+                            <i class='bx bx-copy'></i>
+                            <span>hieuvm.bo.01@gmail.com</span>
+                        </button>
                     </div>
                 </div>
 
                 <div class="hero-visual">
                     <div class="hero-avatar-card">
-                        <img src="assets/img/CV.png" alt="Vu Minh Hieu - Fullstack Developer" onerror="this.onerror=null; this.src='assets/img/perfil.png';">
+                        <img src="assets/img/hero-profile.jpg" alt="Vu Minh Hieu - Enterprise Fullstack Engineer" loading="eager">
+                        <div class="avatar-gradient-overlay" aria-hidden="true"></div>
                     </div>
                     <div class="hero-float-badge">
-                        <i class='bx bx-layer'></i>
+                        <div class="float-badge-icon"><i class='bx bx-shield-quarter'></i></div>
                         <div>
-                            <div class="badge-title" data-i18n="hero_float_title">Kiến trúc hệ thống</div>
-                            <div class="badge-val">Clean Arch & Cloud IoT</div>
+                            <div class="badge-title" data-i18n="hero_float_title">Chuẩn Enterprise</div>
+                            <div class="badge-val">Clean Arch • Dual Cloud IoT</div>
                         </div>
                     </div>
                 </div>
@@ -122,20 +141,20 @@
         </section>
 
         <!--===== KEY METRICS =====-->
-        <section class="section-metrics">
+        <section class="section-metrics" aria-label="Key Engineering Metrics">
             <div class="container">
                 <div class="metrics-grid">
                     <div class="metric-card">
                         <div class="metric-value">3+</div>
-                        <div class="metric-label" data-i18n="metric_exp">Năm Kinh Nghiệm Thực Chiến</div>
+                        <div class="metric-label" data-i18n="metric_exp">Năm Kinh Nghiệm Production</div>
                     </div>
                     <div class="metric-card">
                         <div class="metric-value">2</div>
-                        <div class="metric-label" data-i18n="metric_iot">Nền Tảng IoT Cloud (AWS & Tuya)</div>
+                        <div class="metric-label" data-i18n="metric_iot">Hệ Sinh Thái IoT Song Song (AWS &amp; Tuya)</div>
                     </div>
                     <div class="metric-card">
                         <div class="metric-value">4+</div>
-                        <div class="metric-label" data-i18n="metric_systems">Hệ Thống Doanh Nghiệp & Super App</div>
+                        <div class="metric-label" data-i18n="metric_systems">Hệ Thống Enterprise &amp; Super App</div>
                     </div>
                     <div class="metric-card">
                         <div class="metric-value">A+</div>
@@ -152,53 +171,169 @@
                     <span class="section-tag" data-i18n="tag_about">Hồ sơ năng lực</span>
                     <h2 class="section-title" data-i18n="about_title">Về Bản Thân</h2>
                     <p class="section-description" data-i18n="about_desc">
-                        Tư duy hệ thống, tập trung vào tính ổn định, bảo mật, khả năng mở rộng quy mô và tạo ra giá trị kinh doanh lâu dài.
+                        Tư duy hệ thống, ưu tiên tính ổn định, bảo mật, khả năng mở rộng quy mô và giá trị vận hành dài hạn.
                     </p>
                 </div>
 
                 <div class="about-grid">
                     <div class="about-img-box">
-                        <img src="assets/img/about.jpg" alt="Vu Minh Hieu workspace">
+                        <img src="assets/img/about-profile.jpg" alt="Vu Minh Hieu at Hanoi University of Industry" loading="lazy">
+                        <div class="about-img-caption">
+                            <i class='bx bxs-graduation'></i>
+                            <span data-i18n="about_edu_badge">Kỹ thuật Phần mềm • Đại học Công nghiệp Hà Nội (HaUI)</span>
+                        </div>
                     </div>
 
                     <div class="about-content">
                         <p class="about-text" data-i18n="about_p1">
-                            Tôi là Kỹ sư Phần mềm Fullstack tốt nghiệp ngành Kỹ thuật Phần mềm tại Đại học Công Nghiệp Hà Nội (HaUI). Với nền tảng kỹ thuật vững chắc và tư duy kiến trúc hệ thống chuẩn mực, tôi đã tham gia trực tiếp vào việc thiết kế kiến trúc và phát triển các sản phẩm công nghệ trọng yếu tại <strong>Tập đoàn SUNHOUSE</strong> và <strong>Brother Industrial Vietnam</strong>.
+                            Tôi là Kỹ sư Phần mềm Fullstack tốt nghiệp ngành Kỹ thuật Phần mềm tại Đại học Công Nghiệp Hà Nội (HaUI). Với nền tảng kỹ thuật vững chắc và tư duy kiến trúc hệ thống chuẩn mực, tôi đã trực tiếp thiết kế kiến trúc và phát triển các sản phẩm công nghệ trọng yếu tại <strong>Tập đoàn SUNHOUSE</strong> và <strong>Brother Industrial Vietnam</strong>.
                         </p>
                         <p class="about-text" data-i18n="about_p2">
-                            Thế mạnh cốt lõi của tôi bao gồm: Thiết kế hệ thống Backend .NET 8 theo Clean Architecture và Microservices (BFF Gateway YARP, Redis Cache, CQRS MediatR); Xây dựng ứng dụng Đa nền tảng Flutter (Clean Architecture + Riverpod 2.x, Custom 2D Canvas rendering); Viết cầu nối Native (Kotlin, Swift, Objective-C); Tích hợp song song 2 hệ sinh thái Smart Home IoT (AWS IoT Core MQTT + ESP32 BLE và Tuya SmartLife SDK / Sweeper P2P Map); cùng năng lực Tối ưu hóa hiệu năng cơ sở dữ liệu chuyên sâu (SQL Tuning, Indexing, Execution Plan).
+                            Thế mạnh cốt lõi của tôi tập trung vào 4 mũi nhọn: thiết kế Backend .NET 8 theo Clean Architecture &amp; Microservices (YARP BFF Gateway, Redis, CQRS MediatR); phát triển Super App Flutter (Clean Architecture + Riverpod 2.x, Custom 2D Canvas) kèm cầu nối Native (Kotlin, Swift, Objective-C); vận hành song song 2 hệ sinh thái Smart Home IoT (AWS IoT Core MQTT + ESP32 BLE và Tuya SmartLife SDK / Sweeper P2P); cùng năng lực SQL Performance Tuning chuyên sâu.
                         </p>
 
                         <div class="about-highlights">
                             <div class="about-item">
                                 <i class='bx bx-check-shield'></i>
                                 <div class="about-item-text">
-                                    <h4 data-i18n="about_h1_title">Chuẩn Mực & Bền Vững</h4>
+                                    <h4 data-i18n="about_h1_title">Chuẩn Mực &amp; Bền Vững</h4>
                                     <p data-i18n="about_h1_desc">Áp dụng triệt để SOLID, Clean Architecture, Feature-first và Clean Code.</p>
                                 </div>
                             </div>
                             <div class="about-item">
                                 <i class='bx bx-chip'></i>
                                 <div class="about-item-text">
-                                    <h4 data-i18n="about_h2_title">IoT & Real-time</h4>
-                                    <p data-i18n="about_h2_desc">Làm chủ kết nối phần cứng ESP32 BLE, AWS IoT MQTT SigV4 và SDK Tuya.</p>
+                                    <h4 data-i18n="about_h2_title">IoT &amp; Real-time</h4>
+                                    <p data-i18n="about_h2_desc">Làm chủ ESP32 BLE, AWS IoT MQTT SigV4 và Tuya SmartLife SDK.</p>
                                 </div>
                             </div>
                             <div class="about-item">
                                 <i class='bx bx-data'></i>
                                 <div class="about-item-text">
                                     <h4 data-i18n="about_h3_title">Tối Ưu Hiệu Năng CSDL</h4>
-                                    <p data-i18n="about_h3_desc">Chứng chỉ chuyên sâu SQL Tuning, tối ưu Stored Procedures và Indexing.</p>
+                                    <p data-i18n="about_h3_desc">Chứng chỉ SQL Tuning, phân tích Execution Plan và chiến lược Indexing.</p>
                                 </div>
                             </div>
                             <div class="about-item">
                                 <i class='bx bx-bulb'></i>
                                 <div class="about-item-text">
-                                    <h4 data-i18n="about_h4_title">Văn Hóa Chuyên Nghiệp</h4>
-                                    <p data-i18n="about_h4_desc">Kinh nghiệm làm việc chuẩn Horenso, Kaizen từ môi trường doanh nghiệp Nhật Bản.</p>
+                                    <h4 data-i18n="about_h4_title">Văn Hóa Doanh Nghiệp</h4>
+                                    <p data-i18n="about_h4_desc">Kinh nghiệm triển khai quốc tế chuẩn Horenso, Kaizen của Nhật Bản.</p>
                                 </div>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== SYSTEM ARCHITECTURE BLUEPRINT =====-->
+        <section class="section section-alt" id="architecture">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-i18n="tag_arch">Tư duy kiến trúc</span>
+                    <h2 class="section-title" data-i18n="arch_title">Bản Thiết Kế Hệ Thống Chuẩn Enterprise</h2>
+                    <p class="section-description" data-i18n="arch_desc">
+                        Mô hình kiến trúc tham chiếu đa tầng kết hợp Super App Flutter, Backend .NET 8 BFF và Dual-Track Smart Home IoT Cloud.
+                    </p>
+                </div>
+
+                <!-- Interactive-looking Topology Blueprint -->
+                <div class="arch-blueprint">
+                    <div class="arch-layer">
+                        <div class="arch-layer-label">
+                            <span class="layer-step">01</span>
+                            <span data-i18n="arch_l1">Tầng Client &amp; Native Bridge</span>
+                        </div>
+                        <div class="arch-nodes">
+                            <div class="arch-node">
+                                <div class="arch-node-head"><i class='bx bx-mobile-alt'></i> Flutter Super App</div>
+                                <div class="arch-node-sub">Feature-first Clean Arch • Riverpod 2.x • Custom 2D Canvas</div>
+                            </div>
+                            <div class="arch-node">
+                                <div class="arch-node-head"><i class='bx bx-code-block'></i> Native Channels</div>
+                                <div class="arch-node-sub">Kotlin / Swift / Obj-C • Protocomm BLE • Tuya SDK Wrapper</div>
+                            </div>
+                            <div class="arch-node">
+                                <div class="arch-node-head"><i class='bx bx-desktop'></i> Web MFE &amp; Desktop</div>
+                                <div class="arch-node-sub">React 18 Module Federation • WPF MVVM (e-Signature)</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="arch-connector" aria-hidden="true">
+                        <span>HTTPS / gRPC / SignalR WebSocket / MQTT SigV4</span>
+                    </div>
+
+                    <div class="arch-layer">
+                        <div class="arch-layer-label">
+                            <span class="layer-step">02</span>
+                            <span data-i18n="arch_l2">Tầng Gateway &amp; Microservices (.NET 8)</span>
+                        </div>
+                        <div class="arch-nodes">
+                            <div class="arch-node highlight-node">
+                                <div class="arch-node-head"><i class='bx bx-network-chart'></i> BFF Gateway (YARP)</div>
+                                <div class="arch-node-sub">Auth Aggregation • Rate Limiting • Credential Provisioning</div>
+                            </div>
+                            <div class="arch-node">
+                                <div class="arch-node-head"><i class='bx bx-server'></i> Core Domain Services</div>
+                                <div class="arch-node-sub">CQRS (MediatR) • Dapper / EF Core • Idempotent Loyalty &amp; DMS</div>
+                            </div>
+                            <div class="arch-node">
+                                <div class="arch-node-head"><i class='bx bx-bolt-circle'></i> Real-time &amp; Cache</div>
+                                <div class="arch-node-sub">SignalR Hub • Redis Distributed Cache • OpenTelemetry</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="arch-connector" aria-hidden="true">
+                        <span>Dual IoT Cloud Abstraction • Tuned SQL &amp; Object Storage</span>
+                    </div>
+
+                    <div class="arch-layer">
+                        <div class="arch-layer-label">
+                            <span class="layer-step">03</span>
+                            <span data-i18n="arch_l3">Tầng Dual IoT Cloud &amp; Dữ liệu</span>
+                        </div>
+                        <div class="arch-nodes">
+                            <div class="arch-node track-aws">
+                                <div class="arch-node-head"><i class='bx bxl-aws'></i> Track A: AWS IoT Core</div>
+                                <div class="arch-node-sub">ESP32 BLE (ECDH/AES-CTR) • Cognito/STS • OTA Jobs • NLP Voice</div>
+                            </div>
+                            <div class="arch-node track-tuya">
+                                <div class="arch-node-head"><i class='bx bx-wifi'></i> Track B: Tuya Cloud &amp; P2P</div>
+                                <div class="arch-node-sub">HMAC-SHA256 Auth • DP Schema • Sweeper P2P LZ4 Binary Stream</div>
+                            </div>
+                            <div class="arch-node">
+                                <div class="arch-node-head"><i class='bx bx-data'></i> Tuned Data Layer</div>
+                                <div class="arch-node-sub">PostgreSQL • SQL Server (Indexed/Tuned SP) • MinIO S3</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 Architectural Decision / Trade-off Cards -->
+                <div class="adr-grid">
+                    <div class="adr-card">
+                        <div class="adr-badge">ADR-01 • UX Resilience</div>
+                        <h3 data-i18n="adr1_title">Optimistic UI + ACK Correlation</h3>
+                        <p data-i18n="adr1_desc">
+                            Thay vì chờ round-trip MQTT khiến nút bấm bị giật/nháy, UI cập nhật trạng thái tức thì kết hợp DebounceState và đối chiếu ACK correlation ID; tự động rollback nếu quá timeout.
+                        </p>
+                    </div>
+                    <div class="adr-card">
+                        <div class="adr-badge">ADR-02 • Dual Cloud IoT</div>
+                        <h3 data-i18n="adr2_title">Capability-driven IoT Abstraction</h3>
+                        <p data-i18n="adr2_desc">
+                            Tách biệt tầng Domain khỏi SDK cụ thể của AWS IoT hay Tuya bằng Adapter/Repository pattern, giúp ứng dụng vận hành song song 2 hệ phần cứng trên cùng một trải nghiệm hợp nhất.
+                        </p>
+                    </div>
+                    <div class="adr-card">
+                        <div class="adr-badge">ADR-03 • Performance</div>
+                        <h3 data-i18n="adr3_title">SQL Execution Plan &amp; Dapper</h3>
+                        <p data-i18n="adr3_desc">
+                            Sử dụng Dapper cho các luồng đọc/ghi tải cao kết hợp tái cấu trúc Indexing và Stored Procedures dựa trên Execution Plan, tránh N+1 và giảm tải CPU máy chủ CSDL.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -211,7 +346,7 @@
                     <span class="section-tag" data-i18n="tag_skills">Năng lực cốt lõi</span>
                     <h2 class="section-title" data-i18n="skills_title">Ma Trận Kỹ Năng Kỹ Thuật</h2>
                     <p class="section-description" data-i18n="skills_desc">
-                        Hệ thống kỹ năng được cấu trúc theo 4 trụ cột kỹ thuật chuẩn Enterprise Mobile & Backend Architect.
+                        Hệ thống kỹ năng được cấu trúc theo 4 trụ cột kỹ thuật chuẩn Enterprise Mobile &amp; Backend Architect.
                     </p>
                 </div>
 
@@ -220,7 +355,7 @@
                     <div class="skill-pillar-card">
                         <div class="pillar-header">
                             <div class="pillar-icon-box"><i class='bx bx-server'></i></div>
-                            <h3 class="pillar-title" data-i18n="pillar1_title">Backend, Microservices & Architecture</h3>
+                            <h3 class="pillar-title" data-i18n="pillar1_title">Backend, Microservices &amp; Architecture</h3>
                         </div>
                         <p class="pillar-desc" data-i18n="pillar1_desc">
                             Thiết kế Backend API hiệu năng cao, cơ chế phân tán, API Gateway BFF, xử lý luồng dữ liệu realtime và tuân thủ các nguyên lý kiến trúc hướng đối tượng.
@@ -230,11 +365,11 @@
                             <span class="tech-tag">ASP.NET Core Web API</span>
                             <span class="tech-tag">BFF Gateway (YARP)</span>
                             <span class="tech-tag">CQRS (MediatR)</span>
-                            <span class="tech-tag">gRPC & SignalR</span>
-                            <span class="tech-tag">Dapper & EF Core</span>
+                            <span class="tech-tag">gRPC &amp; SignalR</span>
+                            <span class="tech-tag">Dapper &amp; EF Core</span>
                             <span class="tech-tag">Redis Distributed Cache</span>
                             <span class="tech-tag">Clean Architecture</span>
-                            <span class="tech-tag">SOLID & DI</span>
+                            <span class="tech-tag">SOLID &amp; DI</span>
                             <span class="tech-tag">MinIO S3</span>
                             <span class="tech-tag">OpenTelemetry</span>
                         </div>
@@ -244,7 +379,7 @@
                     <div class="skill-pillar-card">
                         <div class="pillar-header">
                             <div class="pillar-icon-box"><i class='bx bx-mobile-alt'></i></div>
-                            <h3 class="pillar-title" data-i18n="pillar2_title">Mobile (Flutter), Native Bridge & Frontend</h3>
+                            <h3 class="pillar-title" data-i18n="pillar2_title">Mobile (Flutter), Native Bridge &amp; Frontend</h3>
                         </div>
                         <p class="pillar-desc" data-i18n="pillar2_desc">
                             Phát triển Super App đa nền tảng Flutter (iOS/Android/Desktop), viết cầu nối Native Platform Channels và xây dựng kiến trúc Web Micro-frontends.
@@ -267,7 +402,7 @@
                     <div class="skill-pillar-card">
                         <div class="pillar-header">
                             <div class="pillar-icon-box"><i class='bx bx-wifi'></i></div>
-                            <h3 class="pillar-title" data-i18n="pillar3_title">Smart Home IoT, Cloud & Firmware</h3>
+                            <h3 class="pillar-title" data-i18n="pillar3_title">Smart Home IoT, Cloud &amp; Firmware</h3>
                         </div>
                         <p class="pillar-desc" data-i18n="pillar3_desc">
                             Vận hành song song 2 giải pháp Smart Home IoT: AWS IoT Core MQTT kết nối vi điều khiển ESP32 và tích hợp Tuya SmartLife SDK / Sweeper P2P SDK.
@@ -281,7 +416,7 @@
                             <span class="tech-tag">Tuya SmartLife SDK</span>
                             <span class="tech-tag">Tuya Sweeper SDK P2P (LZ4)</span>
                             <span class="tech-tag">Tuya Cloud (HMAC-SHA256)</span>
-                            <span class="tech-tag">Optimistic UI & ACK</span>
+                            <span class="tech-tag">Optimistic UI &amp; ACK</span>
                             <span class="tech-tag">NLP Voice Control</span>
                         </div>
                     </div>
@@ -290,7 +425,7 @@
                     <div class="skill-pillar-card">
                         <div class="pillar-header">
                             <div class="pillar-icon-box"><i class='bx bx-data'></i></div>
-                            <h3 class="pillar-title" data-i18n="pillar4_title">Database, DevOps & Quality Standards</h3>
+                            <h3 class="pillar-title" data-i18n="pillar4_title">Database, DevOps &amp; Quality Standards</h3>
                         </div>
                         <p class="pillar-desc" data-i18n="pillar4_desc">
                             Tối ưu hóa hiệu năng truy vấn CSDL chuyên sâu, thiết kế cấu trúc dữ liệu quy mô lớn, xây dựng luồng tự động hóa CI/CD và quy trình chất lượng chuẩn quốc tế.
@@ -302,10 +437,10 @@
                             <span class="tech-tag">Execution Plan Analysis</span>
                             <span class="tech-tag">Stored Procedures Tuning</span>
                             <span class="tech-tag">Docker</span>
-                            <span class="tech-tag">CI/CD & Git Flow</span>
+                            <span class="tech-tag">CI/CD &amp; Git Flow</span>
                             <span class="tech-tag">Firebase (FCM/Crashlytics)</span>
                             <span class="tech-tag">Agile / Scrum</span>
-                            <span class="tech-tag">Horenso & Kaizen</span>
+                            <span class="tech-tag">Horenso &amp; Kaizen</span>
                         </div>
                     </div>
                 </div>
@@ -313,7 +448,7 @@
         </section>
 
         <!--===== WORK EXPERIENCE =====-->
-        <section class="section" id="experience">
+        <section class="section section-alt" id="experience">
             <div class="container">
                 <div class="section-header">
                     <span class="section-tag" data-i18n="tag_exp">Hành trình nghề nghiệp</span>
@@ -330,7 +465,7 @@
                         <div class="timeline-content">
                             <div class="timeline-header">
                                 <div>
-                                    <h3 class="timeline-role" data-i18n="job1_role">Fullstack Developer (.NET & Flutter)</h3>
+                                    <h3 class="timeline-role" data-i18n="job1_role">Fullstack Developer (.NET &amp; Flutter)</h3>
                                     <div class="timeline-company" data-i18n="job1_company">Công ty Công nghệ và Ứng dụng Sunhouse (Sunhouse Group JSC)</div>
                                 </div>
                                 <span class="timeline-period" data-i18n="job1_period">10/2025 - Hiện tại</span>
@@ -340,13 +475,13 @@
                                     Phát triển hệ sinh thái Super App eSunhouse V2 (Flutter iOS/Android, cấu trúc feature modules theo Clean Architecture + Riverpod 2.x), hệ thống Backend API (.NET 8, Dapper, PostgreSQL/SQL Server, Redis) và Web Micro-frontends (Shell App / CRM MFE theo Module Federation).
                                 </li>
                                 <li data-i18n="job1_b2">
-                                    <strong>Kiến trúc AWS IoT Core & ESP32:</strong> Triển khai BLE Provisioning (Protocomm Security 1, ECDH Curve25519, AES-CTR); xây dựng kênh điều khiển realtime qua AWS IoT Core MQTT (SigV4 WebSocket, AWS Cognito/STS) kết hợp SignalR Hub, cơ chế Optimistic UI + DebounceState + ACK correlation chống nháy giao diện, TCP Network Guard và điều khiển giọng nói Tiếng Việt (NLP Voice Control).
+                                    <strong>Kiến trúc AWS IoT Core &amp; ESP32:</strong> Triển khai BLE Provisioning (Protocomm Security 1, ECDH Curve25519, AES-CTR); xây dựng kênh điều khiển realtime qua AWS IoT Core MQTT (SigV4 WebSocket, AWS Cognito/STS) kết hợp SignalR Hub, cơ chế Optimistic UI + DebounceState + ACK correlation chống nháy giao diện, TCP Network Guard và điều khiển giọng nói Tiếng Việt (NLP Voice Control).
                                 </li>
                                 <li data-i18n="job1_b3">
-                                    <strong>Tích hợp Tuya SDK, Sweeper P2P & Tuya Cloud song song AWS:</strong> Xây dựng cầu nối Native (Kotlin, Swift, Objective-C) tích hợp Tuya SmartLife App SDK & Tuya Cloud để ghép nối, điều khiển thiết bị theo DP Schema, quản lý kịch bản (Scene SDK) và chia sẻ thiết bị; thiết kế luồng cấp phát Tuya Credential (HMAC-SHA256) từ Backend và giải mã luồng P2P Binary/LZ4 (Sweeper SDK) để vẽ bản đồ Robot Laser 2D realtime trên Flutter bằng Custom Canvas.
+                                    <strong>Tích hợp Tuya SDK, Sweeper P2P &amp; Tuya Cloud song song AWS:</strong> Xây dựng cầu nối Native (Kotlin, Swift, Objective-C) tích hợp Tuya SmartLife App SDK &amp; Tuya Cloud để ghép nối, điều khiển thiết bị theo DP Schema, quản lý kịch bản (Scene SDK) và chia sẻ thiết bị; thiết kế luồng cấp phát Tuya Credential (HMAC-SHA256) từ Backend và giải mã luồng P2P Binary/LZ4 (Sweeper SDK) để vẽ bản đồ Robot Laser 2D realtime trên Flutter bằng Custom Canvas.
                                 </li>
                                 <li data-i18n="job1_b4">
-                                    <strong>Phát triển nghiệp vụ e-Warranty, DMS & Loyalty:</strong> Xây dựng phân hệ kích hoạt/tra cứu bảo hành điện tử, nhập kho đại lý (DMS), tích xu đổi quà Sunhouse Xu (Idempotency, Contextual Palette phân hạng thành viên), Banner sự kiện động và tích hợp Firebase FCM, Zalo ZNS, MinIO.
+                                    <strong>Phát triển nghiệp vụ e-Warranty, DMS &amp; Loyalty:</strong> Xây dựng phân hệ kích hoạt/tra cứu bảo hành điện tử, nhập kho đại lý (DMS), tích xu đổi quà Sunhouse Xu (Idempotency, Contextual Palette phân hạng thành viên), Banner sự kiện động và tích hợp Firebase FCM, Zalo ZNS, MinIO.
                                 </li>
                             </ul>
                         </div>
@@ -358,7 +493,7 @@
                         <div class="timeline-content">
                             <div class="timeline-header">
                                 <div>
-                                    <h3 class="timeline-role" data-i18n="job2_role">Software Engineer (.NET & Cross-platform)</h3>
+                                    <h3 class="timeline-role" data-i18n="job2_role">Software Engineer (.NET &amp; Cross-platform)</h3>
                                     <div class="timeline-company" data-i18n="job2_company">Brother Industrial Vietnam</div>
                                 </div>
                                 <span class="timeline-period" data-i18n="job2_period">11/2023 - 10/2025</span>
@@ -383,115 +518,200 @@
             </div>
         </section>
 
-        <!--===== FEATURED PROJECTS =====-->
+        <!--===== FEATURED CASE STUDIES =====-->
         <section class="section" id="projects">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag" data-i18n="tag_projects">Sản phẩm thực tế</span>
+                    <span class="section-tag" data-i18n="tag_projects">Case Studies Kiến Trúc</span>
                     <h2 class="section-title" data-i18n="projects_title">Dự Án Trọng Điểm</h2>
                     <p class="section-description" data-i18n="projects_desc">
-                        Các case study thực tế từ kiến trúc đa nền tảng, hệ thống IoT công nghiệp đến giải pháp số hóa quy trình doanh nghiệp.
+                        Mỗi dự án được trình bày theo cấu trúc Bối cảnh &rarr; Kiến trúc &amp; Trade-offs &rarr; Tác động thực tế.
                     </p>
                 </div>
 
                 <div class="projects-grid">
                     <!-- Project 01 -->
-                    <div class="project-card">
-                        <div class="project-img-wrapper">
-                            <img src="assets/img/work1.jpg" alt="eSunhouse V2 Super App">
-                            <span class="project-badge-top">Enterprise Super App & IoT</span>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-company">Tập đoàn SUNHOUSE (10/2025 - Hiện tại)</div>
-                            <h3 class="project-title" data-i18n="p1_title">Hệ Sinh Thái Super App, Smart Home IoT & Bảo Hành Điện Tử (eSunhouse V2)</h3>
-                            <p class="project-desc" data-i18n="p1_desc">
-                                Super App đa dịch vụ và nền tảng Backend .NET 8 vận hành song song 2 luồng IoT: (1) AWS IoT Core MQTT SigV4, ESP32 BLE Provisioning (ECDH/AES-CTR), OTA Firmware & Điều khiển giọng nói; (2) Tuya SmartLife SDK, Tuya Cloud Auth HMAC-SHA256, giải mã luồng Sweeper P2P LZ4 dựng bản đồ Robot Laser 2D realtime trên Flutter. Tích hợp e-Warranty, DMS và Loyalty.
-                            </p>
-                            <div class="project-tech">
-                                <span class="tech-tag">Flutter (Riverpod 2.x)</span>
-                                <span class="tech-tag">.NET 8 Web API</span>
-                                <span class="tech-tag">Kotlin/Swift Channels</span>
-                                <span class="tech-tag">AWS IoT Core MQTT</span>
-                                <span class="tech-tag">Tuya SDK & Sweeper P2P</span>
-                                <span class="tech-tag">PostgreSQL & Redis</span>
+                    <article class="project-card">
+                        <div class="project-blueprint bp-iot">
+                            <span class="project-badge-top">Enterprise Super App &amp; Dual IoT</span>
+                            <div class="bp-diagram">
+                                <span class="bp-node">Flutter Canvas</span>
+                                <span class="bp-arrow">&harr;</span>
+                                <span class="bp-node bp-accent">.NET 8 BFF</span>
+                                <span class="bp-arrow">&harr;</span>
+                                <span class="bp-node">AWS MQTT / Tuya P2P</span>
                             </div>
                         </div>
-                    </div>
+                        <div class="project-body">
+                            <div class="project-company">SUNHOUSE GROUP (10/2025 - Present)</div>
+                            <h3 class="project-title" data-i18n="p1_title">Hệ Sinh Thái Super App, Smart Home IoT &amp; Bảo Hành Điện Tử (eSunhouse V2)</h3>
+                            <div class="case-study-blocks">
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_challenge">Bài toán:</span>
+                                    <span class="cs-val" data-i18n="p1_challenge">Hợp nhất 2 hệ sinh thái phần cứng (ESP32 AWS IoT &amp; Tuya SDK) cùng e-Warranty, DMS, Loyalty trên 1 Super App.</span>
+                                </div>
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_solution">Kiến trúc:</span>
+                                    <span class="cs-val" data-i18n="p1_solution">Clean Arch + Riverpod 2.x, Native Channels (Kotlin/Swift), AWS MQTT SigV4 + Optimistic UI, giải mã Sweeper P2P LZ4 lên 2D Canvas, .NET 8 BFF.</span>
+                                </div>
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_impact">Kết quả:</span>
+                                    <span class="cs-val" data-i18n="p1_impact">Điều khiển thiết bị mượt mà không nháy UI, bản đồ Robot Laser 2D realtime, giao dịch xu Loyalty đảm bảo Idempotency.</span>
+                                </div>
+                            </div>
+                            <div class="project-footer-row">
+                                <div class="project-tech">
+                                    <span class="tech-tag">Flutter</span>
+                                    <span class="tech-tag">.NET 8</span>
+                                    <span class="tech-tag">AWS IoT</span>
+                                    <span class="tech-tag">Tuya P2P</span>
+                                    <span class="tech-tag">PostgreSQL &amp; Redis</span>
+                                </div>
+                                <button type="button" class="btn-case-detail" data-project="p1" data-i18n="btn_case_detail">
+                                    <span>Chi tiết kiến trúc</span> <i class='bx bx-right-arrow-alt'></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
 
                     <!-- Project 02 -->
-                    <div class="project-card">
-                        <div class="project-img-wrapper">
-                            <img src="assets/img/work2.jpg" alt="Order Management System OMS">
+                    <article class="project-card">
+                        <div class="project-blueprint bp-oms">
                             <span class="project-badge-top">Internal Digital Transformation</span>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-company">Brother Vietnam (01/2025 - 06/2025)</div>
-                            <h3 class="project-title" data-i18n="p2_title">Hệ Thống Quản Lý Đặt Hàng & Phê Duyệt Điện Tử (OMS)</h3>
-                            <p class="project-desc" data-i18n="p2_desc">
-                                Số hóa 100% quy trình đặt hàng và phát hành đơn nội bộ cho Phòng Kỹ thuật Phát triển Brother Vietnam. Thay thế toàn bộ thủ tục giấy tờ thủ công bằng luồng phê duyệt điện tử (e-Approval đa cấp), tích hợp thông báo tự động và phân quyền ma trận, giúp tiết kiệm đáng kể thời gian và chi phí vận hành.
-                            </p>
-                            <div class="project-tech">
-                                <span class="tech-tag">ASP.NET Core</span>
-                                <span class="tech-tag">C# (.NET 8)</span>
-                                <span class="tech-tag">Dapper & EF Core</span>
-                                <span class="tech-tag">SQL Server</span>
-                                <span class="tech-tag">JavaScript & Bootstrap</span>
+                            <div class="bp-diagram">
+                                <span class="bp-node">Matrix RBAC</span>
+                                <span class="bp-arrow">&rarr;</span>
+                                <span class="bp-node bp-accent">.NET 8 OMS</span>
+                                <span class="bp-arrow">&rarr;</span>
+                                <span class="bp-node">Tuned SQL Server</span>
                             </div>
                         </div>
-                    </div>
+                        <div class="project-body">
+                            <div class="project-company">BROTHER VIETNAM (01/2025 - 06/2025)</div>
+                            <h3 class="project-title" data-i18n="p2_title">Hệ Thống Quản Lý Đặt Hàng &amp; Phê Duyệt Điện Tử (OMS)</h3>
+                            <div class="case-study-blocks">
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_challenge">Bài toán:</span>
+                                    <span class="cs-val" data-i18n="p2_challenge">Quy trình đặt hàng &amp; trình ký giấy tại Phòng Kỹ thuật Phát triển chậm, khó truy vết trạng thái.</span>
+                                </div>
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_solution">Kiến trúc:</span>
+                                    <span class="cs-val" data-i18n="p2_solution">Solo Fullstack .NET 8, Dapper &amp; EF Core, SQL Server, luồng e-Approval đa cấp kèm phân quyền ma trận và audit log.</span>
+                                </div>
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_impact">Kết quả:</span>
+                                    <span class="cs-val" data-i18n="p2_impact">Số hóa 100% quy trình đặt hàng nội bộ, loại bỏ thủ tục giấy tờ và rút ngắn thời gian phê duyệt liên phòng ban.</span>
+                                </div>
+                            </div>
+                            <div class="project-footer-row">
+                                <div class="project-tech">
+                                    <span class="tech-tag">ASP.NET Core</span>
+                                    <span class="tech-tag">.NET 8</span>
+                                    <span class="tech-tag">Dapper &amp; EF</span>
+                                    <span class="tech-tag">SQL Server</span>
+                                </div>
+                                <button type="button" class="btn-case-detail" data-project="p2" data-i18n="btn_case_detail">
+                                    <span>Chi tiết kiến trúc</span> <i class='bx bx-right-arrow-alt'></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
 
                     <!-- Project 03 -->
-                    <div class="project-card">
-                        <div class="project-img-wrapper">
-                            <img src="assets/img/work3.jpg" alt="Rack Logistics Cross-platform App">
+                    <article class="project-card">
+                        <div class="project-blueprint bp-logistics">
                             <span class="project-badge-top">Global Logistics App</span>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-company">Brother Vietnam (12/2024 - 02/2025)</div>
-                            <h3 class="project-title" data-i18n="p3_title">Ứng Dụng Đa Nền Tảng Quản Lý Vận Chuyển Rack Quốc Tế</h3>
-                            <p class="project-desc" data-i18n="p3_desc">
-                                Phát triển ứng dụng Flutter đa nền tảng (iOS, Desktop, Web) cho Bộ phận Xuất nhập khẩu (Logistics). Tích hợp quét mã QR Code siêu nhanh, cơ chế đa ngôn ngữ (i18n) để theo dõi vòng đời các giá đỡ hàng (Rack) trong chuỗi vận chuyển quốc tế. Giải cứu tiến độ và đưa vào triển khai thành công tại chi nhánh Hong Kong và Nhật Bản.
-                            </p>
-                            <div class="project-tech">
-                                <span class="tech-tag">Flutter Cross-platform</span>
-                                <span class="tech-tag">ASP.NET Core Web API</span>
-                                <span class="tech-tag">SQL Server</span>
-                                <span class="tech-tag">QR Code Scanner</span>
-                                <span class="tech-tag">i18n Multi-language</span>
+                            <div class="bp-diagram">
+                                <span class="bp-node">Flutter (iOS/Web/Win)</span>
+                                <span class="bp-arrow">&rarr;</span>
+                                <span class="bp-node bp-accent">QR Pipeline</span>
+                                <span class="bp-arrow">&rarr;</span>
+                                <span class="bp-node">VN / HK / JP</span>
                             </div>
                         </div>
-                    </div>
+                        <div class="project-body">
+                            <div class="project-company">BROTHER VIETNAM (12/2024 - 02/2025)</div>
+                            <h3 class="project-title" data-i18n="p3_title">Ứng Dụng Đa Nền Tảng Quản Lý Vận Chuyển Rack Quốc Tế</h3>
+                            <div class="case-study-blocks">
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_challenge">Bài toán:</span>
+                                    <span class="cs-val" data-i18n="p3_challenge">Hệ thống theo dõi giá đỡ hàng (Rack) xuyên biên giới bị trễ tiến độ, thiếu hỗ trợ đa nền tảng &amp; đa ngôn ngữ.</span>
+                                </div>
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_solution">Kiến trúc:</span>
+                                    <span class="cs-val" data-i18n="p3_solution">Flutter Cross-platform (iOS, Desktop, Web) kết hợp ASP.NET Core API, QR Scanner tốc độ cao và i18n (VI/EN/JP).</span>
+                                </div>
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_impact">Kết quả:</span>
+                                    <span class="cs-val" data-i18n="p3_impact">Giải cứu thành công tiến độ dự án và đưa vào vận hành thực tế tại chi nhánh Hong Kong &amp; Nhật Bản.</span>
+                                </div>
+                            </div>
+                            <div class="project-footer-row">
+                                <div class="project-tech">
+                                    <span class="tech-tag">Flutter</span>
+                                    <span class="tech-tag">ASP.NET Core</span>
+                                    <span class="tech-tag">QR Scanner</span>
+                                    <span class="tech-tag">i18n (VI/EN/JP)</span>
+                                </div>
+                                <button type="button" class="btn-case-detail" data-project="p3" data-i18n="btn_case_detail">
+                                    <span>Chi tiết kiến trúc</span> <i class='bx bx-right-arrow-alt'></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
 
                     <!-- Project 04 -->
-                    <div class="project-card">
-                        <div class="project-img-wrapper">
-                            <img src="assets/img/work4.jpg" alt="Engineering Design Change System">
+                    <article class="project-card">
+                        <div class="project-blueprint bp-wpf">
                             <span class="project-badge-top">Industrial Automation</span>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-company">Brother Vietnam (09/2024 - 12/2024)</div>
-                            <h3 class="project-title" data-i18n="p4_title">Hệ Thống Quản Lý Thay Đổi Thiết Kế Kỹ Thuật (WPF)</h3>
-                            <p class="project-desc" data-i18n="p4_desc">
-                                Hệ thống tự động hóa quy trình sửa đổi và phát hành bản vẽ thiết kế kỹ thuật phòng Kỹ thuật Bảo dưỡng Brother Vietnam. Tích hợp chữ ký số điện tử (e-Signature) bảo mật cao, mã QR định danh bản vẽ, chuẩn hóa luồng phê duyệt và khắc phục hoàn toàn điểm nghẽn của hệ thống legacy cũ.
-                            </p>
-                            <div class="project-tech">
-                                <span class="tech-tag">WPF (C#, XAML, MVVM)</span>
-                                <span class="tech-tag">SQL Server</span>
-                                <span class="tech-tag">Digital Signature (e-Sign)</span>
-                                <span class="tech-tag">QR Code Generator</span>
+                            <div class="bp-diagram">
+                                <span class="bp-node">WPF MVVM</span>
+                                <span class="bp-arrow">&rarr;</span>
+                                <span class="bp-node bp-accent">e-Signature &amp; QR</span>
+                                <span class="bp-arrow">&rarr;</span>
+                                <span class="bp-node">SQL Server</span>
                             </div>
                         </div>
-                    </div>
+                        <div class="project-body">
+                            <div class="project-company">BROTHER VIETNAM (09/2024 - 12/2024)</div>
+                            <h3 class="project-title" data-i18n="p4_title">Hệ Thống Quản Lý Thay Đổi Thiết Kế Kỹ Thuật (WPF)</h3>
+                            <div class="case-study-blocks">
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_challenge">Bài toán:</span>
+                                    <span class="cs-val" data-i18n="p4_challenge">Công cụ legacy cũ thiếu ổn định, tiềm ẩn rủi ro sai lệch phiên bản bản vẽ kỹ thuật tại xưởng bảo dưỡng.</span>
+                                </div>
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_solution">Kiến trúc:</span>
+                                    <span class="cs-val" data-i18n="p4_solution">Tái thiết kế trên WPF (C#, XAML, MVVM), tích hợp Chữ ký số điện tử (e-Signature) và QR định danh bản vẽ.</span>
+                                </div>
+                                <div class="cs-row">
+                                    <span class="cs-label" data-i18n="cs_impact">Kết quả:</span>
+                                    <span class="cs-val" data-i18n="p4_impact">Chuẩn hóa luồng phát hành bản vẽ bảo mật cao, loại bỏ hoàn toàn điểm nghẽn của hệ thống legacy.</span>
+                                </div>
+                            </div>
+                            <div class="project-footer-row">
+                                <div class="project-tech">
+                                    <span class="tech-tag">WPF MVVM</span>
+                                    <span class="tech-tag">C# / XAML</span>
+                                    <span class="tech-tag">e-Signature</span>
+                                    <span class="tech-tag">SQL Server</span>
+                                </div>
+                                <button type="button" class="btn-case-detail" data-project="p4" data-i18n="btn_case_detail">
+                                    <span>Chi tiết kiến trúc</span> <i class='bx bx-right-arrow-alt'></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
         <!--===== CERTIFICATIONS & AWARDS =====-->
-        <section class="section" id="certifications">
+        <section class="section section-alt" id="certifications">
             <div class="container">
                 <div class="section-header">
                     <span class="section-tag" data-i18n="tag_certs">Bảo chứng chuyên môn</span>
-                    <h2 class="section-title" data-i18n="certs_title">Chứng Chỉ & Giải Thưởng</h2>
+                    <h2 class="section-title" data-i18n="certs_title">Chứng Chỉ &amp; Giải Thưởng</h2>
                     <p class="section-description" data-i18n="certs_desc">
                         Quá trình liên tục nâng cấp chuyên môn kỹ thuật và những ghi nhận xuất sắc trong công việc.
                     </p>
@@ -554,8 +774,8 @@
 
                 <div class="contact-grid">
                     <div class="contact-card">
-                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem; color: #fff;" data-i18n="contact_card_title">Liên Hệ Trực Tiếp</h3>
-                        <p style="color: var(--text-muted); font-size: 0.95rem;" data-i18n="contact_card_desc">
+                        <h3 class="contact-card-heading" data-i18n="contact_card_title">Liên Hệ Trực Tiếp</h3>
+                        <p class="contact-card-sub" data-i18n="contact_card_desc">
                             Tôi luôn sẵn sàng phản hồi nhanh chóng qua các kênh liên lạc dưới đây.
                         </p>
 
@@ -571,45 +791,55 @@
                                 <div class="contact-info-icon"><i class='bx bx-phone'></i></div>
                                 <div class="contact-info-text">
                                     <div class="label" data-i18n="lbl_phone">Điện Thoại / Zalo</div>
-                                    <div class="value"><a href="tel:0356239688" style="color:#60a5fa;">0356.239.688</a></div>
+                                    <div class="value value-with-copy">
+                                        <a href="tel:0356239688" class="contact-link">0356.239.688</a>
+                                        <button type="button" class="btn-icon-copy" data-copy="0356239688" aria-label="Copy phone number" title="Copy">
+                                            <i class='bx bx-copy'></i>
+                                        </button>
+                                    </div>
                                 </div>
                             </div>
                             <div class="contact-info-item">
                                 <div class="contact-info-icon"><i class='bx bx-envelope'></i></div>
                                 <div class="contact-info-text">
                                     <div class="label">Email</div>
-                                    <div class="value"><a href="mailto:hieuvm.bo.01@gmail.com" style="color:#60a5fa;">hieuvm.bo.01@gmail.com</a></div>
+                                    <div class="value value-with-copy">
+                                        <a href="mailto:hieuvm.bo.01@gmail.com" class="contact-link">hieuvm.bo.01@gmail.com</a>
+                                        <button type="button" class="btn-icon-copy" data-copy="hieuvm.bo.01@gmail.com" aria-label="Copy email address" title="Copy">
+                                            <i class='bx bx-copy'></i>
+                                        </button>
+                                    </div>
                                 </div>
                             </div>
                             <div class="contact-info-item">
                                 <div class="contact-info-icon"><i class='bx bxl-linkedin'></i></div>
                                 <div class="contact-info-text">
                                     <div class="label">LinkedIn</div>
-                                    <div class="value"><a href="https://www.linkedin.com/in/hieuvm688/" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">linkedin.com/in/hieuvm688</a></div>
+                                    <div class="value"><a href="https://www.linkedin.com/in/hieuvm688/" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/hieuvm688</a></div>
                                 </div>
                             </div>
                             <div class="contact-info-item">
                                 <div class="contact-info-icon"><i class='bx bxl-github'></i></div>
                                 <div class="contact-info-text">
                                     <div class="label">GitHub</div>
-                                    <div class="value"><a href="https://github.com/hieuvm688" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;">github.com/hieuvm688</a></div>
+                                    <div class="value"><a href="https://github.com/hieuvm688" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/hieuvm688</a></div>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <div class="contact-card">
-                        <form class="contact-form" id="contact-form" onsubmit="event.preventDefault(); window.location.href = 'mailto:hieuvm.bo.01@gmail.com?subject=Contact%20from%20Portfolio&body=' + encodeURIComponent(document.getElementById('c-msg').value);">
+                        <form class="contact-form" id="contact-form">
                             <div class="form-group">
-                                <label class="form-label" data-i18n="form_name">Họ và tên của bạn</label>
+                                <label class="form-label" for="c-name" data-i18n="form_name">Họ và tên của bạn</label>
                                 <input type="text" class="form-control" id="c-name" required placeholder="Nguyễn Văn A">
                             </div>
                             <div class="form-group">
-                                <label class="form-label" data-i18n="form_email">Email liên hệ</label>
+                                <label class="form-label" for="c-email" data-i18n="form_email">Email liên hệ</label>
                                 <input type="email" class="form-control" id="c-email" required placeholder="name@company.com">
                             </div>
                             <div class="form-group">
-                                <label class="form-label" data-i18n="form_msg">Tin nhắn / Lời nhắn</label>
+                                <label class="form-label" for="c-msg" data-i18n="form_msg">Tin nhắn / Lời nhắn</label>
                                 <textarea class="form-control" id="c-msg" required placeholder="Nội dung cần trao đổi..."></textarea>
                             </div>
                             <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem;">
@@ -629,16 +859,35 @@
             <div class="footer-brand">Vu Minh Hieu</div>
             <div class="footer-subtitle" data-i18n="footer_subtitle">Fullstack Software Engineer (.NET 8 • Flutter • IoT Cloud)</div>
             <div class="footer-social">
-                <a href="https://www.linkedin.com/in/hieuvm688/" target="_blank" rel="noopener noreferrer" class="social-link"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://github.com/hieuvm688" target="_blank" rel="noopener noreferrer" class="social-link"><i class='bx bxl-github'></i></a>
-                <a href="mailto:hieuvm.bo.01@gmail.com" class="social-link"><i class='bx bx-envelope'></i></a>
-                <a href="tel:0356239688" class="social-link"><i class='bx bx-phone'></i></a>
+                <a href="https://www.linkedin.com/in/hieuvm688/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/hieuvm688" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="mailto:hieuvm.bo.01@gmail.com" class="social-link" aria-label="Email"><i class='bx bx-envelope'></i></a>
+                <a href="tel:0356239688" class="social-link" aria-label="Phone"><i class='bx bx-phone'></i></a>
             </div>
-            <p class="footer-copy">&copy; 2026 Vu Minh Hieu. All rights reserved. Designed with Enterprise Standards.</p>
+            <p class="footer-copy">&copy; 2026 Vu Minh Hieu. All rights reserved. Engineered with Enterprise Architecture Standards.</p>
         </div>
     </footer>
 
+    <!--===== CASE STUDY MODAL =====-->
+    <div class="modal-backdrop" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <div>
+                    <div class="modal-company" id="modal-company"></div>
+                    <h3 class="modal-title" id="modal-title"></h3>
+                </div>
+                <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+                    <i class='bx bx-x'></i>
+                </button>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
     <!-- Scripts -->
-    <script src="assets/js/main.js?v=3"></script>
+    <script src="assets/js/main.js?v=5"></script>
 </body>
 </html>
